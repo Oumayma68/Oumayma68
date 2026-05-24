@@ -61,6 +61,18 @@
 
 ##  Featured Projects
 
+### Flight Tracking — Near Real-Time Data Pipeline
+
+End-to-end pipeline ingesting live aircraft positions over France from the OpenSky API every 10 minutes — OAuth2 auth, retry logic, and SHA256 deduplication via Snowflake MERGE. Raw data transformed hourly by dbt into a star schema, with layered Great Expectations quality checks. Monitored via a Streamlit dashboard.
+
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Great Expectations](https://img.shields.io/badge/Great_Expectations-FF6B6B?style=flat-square&logo=great-expectations&logoColor=white)
+
+---
+
 ###  Job Market Tracker — ELT Pipeline
 
 Ingests job listings from Adzuna API with pagination, rate limiting & retries. Unified data model with automatic skill extraction, Snowflake loading, dbt ELT modeling with tests and doc generation, orchestrated end-to-end by Airflow.
@@ -88,17 +100,6 @@ Airflow-orchestrated pipeline for daily multi-city weather ingestion from OpenWe
 
 ---
 
-### Flight Tracking — Near Real-Time Data Pipeline
-
-End-to-end pipeline ingesting live aircraft positions over France from the OpenSky API every 10 minutes — OAuth2 auth, retry logic, and SHA256 deduplication via Snowflake MERGE. Raw data transformed hourly by dbt into a star schema, with layered Great Expectations quality checks. Monitored via a Streamlit dashboard.
-
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Great Expectations](https://img.shields.io/badge/Great_Expectations-FF6B6B?style=flat-square&logo=great-expectations&logoColor=white)
-
----
 
 ## Writing on Medium
 
