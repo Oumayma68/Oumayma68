@@ -88,11 +88,9 @@ Airflow-orchestrated pipeline for daily multi-city weather ingestion from OpenWe
 
 ---
 
-### Flight Tracking — Real-time Platform
+### Flight Tracking — Near Real-Time Data Pipeline
 
-> **Coming Soon** 🚀
-
-Real-time pipeline tracking aircraft positions from OpenSky API every 10 min (~144 runs/day). Deduplication via SHA256 MERGE into Snowflake, dbt transformations, Great Expectations quality checks, and a Streamlit monitoring dashboard with anomaly detection.
+End-to-end pipeline ingesting live aircraft positions over France from the OpenSky API every 10 minutes — OAuth2 auth, retry logic, and SHA256 deduplication via Snowflake MERGE. Raw data transformed hourly by dbt into a star schema, with layered Great Expectations quality checks. Monitored via a Streamlit dashboard.
 
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
