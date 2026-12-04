@@ -1,8 +1,8 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C447C,100:1D9E75&height=200&section=header&text=Oumayma%20Mhamdi&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Data%20and%20Analytics%20Engineer&descAlignY=55&descSize=22&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C447C,100:1D9E75&height=200&section=header&text=Oumayma%20Mhamdi&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Data%20Engineer&descAlignY=55&descSize=22&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=1D9E75&center=true&vCenter=true&width=600&lines=Building+reliable+data+pipelines+%F0%9F%94%A7;Modeling+clean+%26+tested+data+%F0%9F%93%90;Airflow+%C2%B7+dbt+%C2%B7+Snowflake+%C2%B7+PostgreSQL;Turning+raw+data+into+analytics-ready+insights+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=1D9E75&center=true&vCenter=true&width=650&lines=Building+reliable+data+pipelines+%F0%9F%94%A7;Designing+ETL%2FELT+workflows+%E2%9A%99%EF%B8%8F;Modeling+analytics-ready+data+with+dbt+%F0%9F%93%8A;Python+%C2%B7+SQL+%C2%B7+Airflow+%C2%B7+Snowflake+%C2%B7+dbt;Turning+raw+data+into+trusted+insights+%E2%9C%A8" alt="Typing SVG"/>
 
 <br/>
 
@@ -24,58 +24,81 @@
 
 ---
 
-##  About me
+## About Me
 
-> I am a **Data & Analytics Engineer** passionate about building reliable data systems and transforming raw data into analytics-ready insights.
->
-> I design scalable **ETL/ELT pipelines**, build **data models using dbt**, and enforce **data quality frameworks** to ensure trustworthy analytical datasets.
->
-> Currently working at **École des Mines de Saint-Étienne**, I operate at the intersection of:
-> - Data Engineering (pipelines, ingestion, orchestration)
-> - Analytics Engineering (dbt modeling, testing, data marts)
-> - Data Analytics (KPIs and structured insights)
+Data Engineer with **2+ years of experience** covering the full data lifecycle: from data ingestion and integration to transformation, analytical modeling and data consumption.
+
+I build reliable **ETL/ELT pipelines**, integrate heterogeneous data sources and orchestrate workflows, then design tested, documented and analytics-ready data models that business teams can trust.
+
+My experience spans both **Data Engineering and Analytics Engineering**, with a particular interest in:
+- Data Engineering & Pipeline Development
+- Analytics Engineering & Dimensional Modeling
+- Data Transformation & Modeling with dbt
+- Data Quality, Automation & Reliability
+- Business Intelligence & Data Consumption
+
+Currently working at **École des Mines de Saint-Étienne**, where I develop data integration solutions, automated pipelines and analytical applications.
 
 ---
 
-##  Tech Stack
+## Tech Stack
 
 <div align="center">
 
-### Languages & Core Infrastructure
+### Data Engineering
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+### Analytics Engineering
+
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Great Expectations](https://img.shields.io/badge/Great_Expectations-FF6B6B?style=flat-square&logo=great-expectations&logoColor=white)
+
+### BI & Data Consumption
+
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+### DevOps & Tools
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-### Data Engineering (Ingestion & Orchestration)
+### AI & Machine Learning
 
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-### Analytics Engineering (Modeling & Quality)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Great Expectations](https://img.shields.io/badge/Great_Expectations-FF6B6B?style=flat-square&logo=great-expectations&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 
 </div>
 
 ---
 
-##  Featured Projects
+## Featured Projects
 
----
+### [Flight Tracking — Near Real-Time Data Platform](https://github.com/Oumayma68/Flight_tracking)
 
-### ✈️ Flight Tracking — Near Real-Time ELT Pipeline
+End-to-end data platform ingesting flight data from the OpenSky API every 10 minutes, from raw ingestion to a tested star schema.
 
-End-to-end data platform ingesting live aircraft positions over France from the OpenSky API every 10 minutes.
+- Developed an automated Apache Airflow pipeline with OAuth2 authentication, failure handling and SHA-256-based event identification.
 
-- **Data Engineering:** Built ingestion workflow with OAuth2 authentication, retry logic, and SHA256-based deduplication using Snowflake MERGE.
-- **Analytics Engineering:** Transformed raw data into an analytical **star schema using dbt**, implementing layered data models and quality checks with Great Expectations. Exposed key metrics through a Streamlit dashboard.
+- Implemented reliable data loading into Snowflake using `MERGE INTO` to handle updates and deduplication.
 
+- Built dbt transformations and a star schema to structure flight data for analytical use.
+
+- Implemented data quality checks using Great Expectations and SQL tests.
+
+- Developed a Streamlit dashboard to monitor pipeline execution and data quality.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
@@ -84,49 +107,74 @@ End-to-end data platform ingesting live aircraft positions over France from the 
 
 ---
 
-### 💼 Job Market Tracker — Automated ELT & Data Modeling
+### [Job Market Tracker — End-to-End Data Platform](https://github.com/Oumayma68/job-market-tracker)
 
-Pipeline capturing job listings from the Adzuna API with pagination, rate limiting & retries.
+Automated data platform collecting Data job listings from the France Travail API and turning them into market insights.
+- Developed a Python data collector with OAuth2 authentication, pagination and error handling.
+- Automated data loading and updates in Snowflake using Apache Airflow.
+- Designed dbt models to structure job listings, skills and salary information.
+- Implemented analytical models and data quality tests to explore skill trends, salary distributions and geographical patterns.
+- Built interactive Metabase dashboards to visualize job market trends, in-demand skills, salary insights and geographical distribution.
 
-- **Data Engineering:** Orchestrated ingestion pipeline using Airflow into Snowflake.
-- **Analytics Engineering:** Developed unified analytical data models using dbt, including transformations, schema tests, and automated documentation generation. Includes structured skill extraction logic.
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
+![OAuth2](https://img.shields.io/badge/OAuth2-EB5424?style=flat-square&logo=auth0&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
 ---
 
-### ☀️ Weather Data Pipeline — Batch Ingestion & Analytics Modeling
+### [E-commerce & Supply Chain Data Warehouse](https://github.com/Oumayma68/Olist-E-commerce-Supply-Chain-Intelligence)
 
-Airflow-orchestrated batch pipeline for multi-city weather ingestion from OpenWeather API.
+End-to-end data warehouse project focused on analytical modeling and data quality.
 
-- **Data Engineering:** Python-based normalization and deduplicated storage in Snowflake.
-- **Analytics Engineering:** Built dbt-based transformation layer for analytical datasets with SQL modeling and data quality checks.
+- Developed a Python pipeline to ingest CSV datasets into PostgreSQL using bulk loading with `COPY`.
+- Designed a dbt warehouse with staging models, fact and dimension tables, and `SCD Type 2` snapshots.
+- Implemented data quality tests and anomaly monitoring to improve data reliability.
+- Automated validation workflows using GitHub Actions.
+- Built analytical dashboards in Metabase to explore e-commerce and supply chain data.
 
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
 
 ---
 
-##  Focus Areas
+## Focus Areas
 
-- Data Modeling (Star Schema, dbt Models, Analytical Datasets)
-- KPI Design & Business Metrics
+### Data Engineering
 - ETL / ELT Pipeline Development
-- Data Quality & Testing (Great Expectations, dbt tests)
-- Analytics-Ready Data Platforms
+- Data Ingestion & API Integration
+- Workflow Orchestration with Apache Airflow
+- Data Warehousing with Snowflake & PostgreSQL
+- Automation & Pipeline Reliability
+
+### Analytics Engineering
+- Data Transformation & Modeling with dbt (Staging, Marts)
+- Dimensional Modeling (Star Schema, SCD Type 2)
+- Data Quality, Testing & Validation
+- Analytics-Ready Datasets & Business Intelligence
+- Data Documentation & Trust
+- Data Visualization with Metabase & Streamlit
+
+---
+
+## Certifications
+
+- **Snowflake SnowPro Core** — Certified
+- **dbt Analytics Engineering Certification** — In preparation
 
 ---
 
 ## Writing on Medium
 
-I'm starting to write about data engineering & data analytics frameworks — posts coming soon!
+I'm planning to share insights about Data Engineering, Analytics Engineering and modern data platforms.
 
 <div align="center">
-  
+
 [![Medium](https://img.shields.io/badge/Follow%20me%20on%20Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@oumaymamhamdi14)
 
 </div>
@@ -135,7 +183,7 @@ I'm starting to write about data engineering & data analytics frameworks — pos
 
 <div align="center">
 
-*Open to Data Engineering and Analytics Engineering opportunities*
+**Open to Data Engineer, Analytics Engineer & Data/Analytics Engineer opportunities**
 
 <br/>
 
